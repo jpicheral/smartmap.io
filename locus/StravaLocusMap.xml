@@ -13,6 +13,7 @@ https://docs.locusmap.eu/doku.php?id=manual:advanced:customization:online_maps
 		<name>Strava</name>
 		<mode>All</mode>
 		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{z}/{x}/{y}.png?px=256]]></url>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
 		<zoomPart>{z}-8</zoomPart>
 		<zoomMin>8</zoomMin>
 		<zoomMax>27</zoomMax>
