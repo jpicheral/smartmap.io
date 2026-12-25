@@ -1,6 +1,6 @@
 {
 	"version": 3,
-	"folders":[
+	"folders": [
 		{
 			"name": {
 				"default": "France"
@@ -8,8 +8,8 @@
 			"description": {
 				"default": ""
 			},
-			"folder_key":"",
-			"key":"France"
+			"folder_key": "",
+			"key": "France"
 		},
 		{
 			"name": {
@@ -18,8 +18,8 @@
 			"description": {
 				"default": ""
 			},
-			"folder_key":"",
-			"key":"Suisse"
+			"folder_key": "",
+			"key": "Suisse"
 		},
 		{
 			"name": {
@@ -28,8 +28,8 @@
 			"description": {
 				"default": ""
 			},
-			"folder_key":"",
-			"key":"Espagne"
+			"folder_key": "",
+			"key": "Espagne"
 		},
 		{
 			"name": {
@@ -38,9 +38,79 @@
 			"description": {
 				"default": ""
 			},
-			"folder_key":"",
-			"key":"Autriche"
-		}					
+			"folder_key": "",
+			"key": "Autriche"
+		},
+		{
+			"name": {
+				"default": "Belgique"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "",
+			"key": "Belgique"
+		},
+		{
+			"name": {
+				"default": "Italie"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "",
+			"key": "Italie"
+		},
+		{
+			"name": {
+				"default": "Alpes"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "",
+			"key": "Alpes"
+		},
+		{
+			"name": {
+				"default": "Monde"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "",
+			"key": "Monde"
+		},
+		{
+			"name": {
+				"default": "Google"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "Monde",
+			"key": "Google"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "Monde",
+			"key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "OSM"
+			},
+			"description": {
+				"default": ""
+			},
+			"folder_key": "Monde",
+			"key": "OSM"
+		}
 	],
 	"maps": [
 		{
@@ -51,13 +121,13 @@
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "https://data.geopf.fr/private/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&apikey=ign_scan_ws&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS&STYLE=normal&FORMAT=image/jpeg&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}.jpg",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://data.geopf.fr/private/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&apikey=ign_scan_ws&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS&STYLE=normal&FORMAT=image/jpeg&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 18,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -66,8 +136,8 @@
 				}
 			],
 			"unique_id": "Scan FR",
-			"folder_key":"France"
-		},	
+			"folder_key": "France"
+		},
 		{
 			"name": {
 				"default": "Orthophoto FR"
@@ -77,12 +147,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -91,8 +161,8 @@
 				}
 			],
 			"unique_id": "Orthophoto FR",
-			"folder_key":"France"
-		},	
+			"folder_key": "France"
+		},
 		{
 			"name": {
 				"default": "Plan FR"
@@ -102,12 +172,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -116,8 +186,8 @@
 				}
 			],
 			"unique_id": "Plan FR",
-			"folder_key":"France"
-		},			
+			"folder_key": "France"
+		},
 		{
 			"name": {
 				"default": "Pente FR"
@@ -127,12 +197,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://data.geopf.fr/wmts?Layer=GEOGRAPHICALGRIDSYSTEMS.SLOPES.MOUNTAIN&Style=normal&TileMatrixSet=PM&SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 16,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -141,9 +211,8 @@
 				}
 			],
 			"unique_id": "Pente FR",
-			"folder_key":"France"
-		},			
-
+			"folder_key": "France"
+		},
 		{
 			"name": {
 				"default": "Iti ski FR"
@@ -153,12 +222,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&TileMatrixSet=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&Layer=TRACES.RANDO.HIVERNALE&FORMAT=image/png&Style=normal",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 6,
+			"maxZoom": 16,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -167,7 +236,207 @@
 				}
 			],
 			"unique_id": "Iti ski FR",
-			"folder_key":"France"
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN France Cadastre"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=CADASTRALPARCELS.PARCELLAIRE_EXPRESS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1103",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN France Plan J+1"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1105",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN France Littoral"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.COASTALMAPS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 6,
+			"maxZoom": 16,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1106",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN LiDAR Relief terrain (MNT)"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1120",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN LiDAR Relief sursol (MNS)"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1121",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN LiDAR Hauteur végétation et bâti (MNH)"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1122",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN LiDAR Plan IGN LiDAR Terrain"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=PLANIGN.LIDAR.TERRAIN&TILEMATRIXSET=PM_6_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 6,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1123",
+			"folder_key": "France"
+		},
+		{
+			"name": {
+				"default": "IGN LiDAR Classification"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_CLASS&TILEMATRIXSET=PM_0_18&STYLE=cartes-classes-p&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© IGN",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1124",
+			"folder_key": "France"
 		},
 		{
 			"name": {
@@ -177,13 +446,13 @@
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "http://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/{z}/{x}/{y}.jpeg",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/{z}/{x}/{y}.jpeg",
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -192,7 +461,7 @@
 				}
 			],
 			"unique_id": "Scan CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -202,13 +471,13 @@
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "http://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.hangneigung-ueber_30/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.hangneigung-ueber_30/default/current/3857/{z}/{x}/{y}.png",
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 17,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -217,7 +486,7 @@
 				}
 			],
 			"unique_id": "Pente CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -228,12 +497,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://wmts101.geo.admin.ch/1.0.0/ch.swisstopo-karto.skitouren/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 17,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -242,7 +511,7 @@
 				}
 			],
 			"unique_id": "Iti ski CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -253,12 +522,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swisstlm3d-wanderwege/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 18,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -267,7 +536,7 @@
 				}
 			],
 			"unique_id": "Iti pedestre CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -278,12 +547,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.astra.mountainbikeland/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© OFROU / SuisseMobile",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 18,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -292,7 +561,7 @@
 				}
 			],
 			"unique_id": "Iti VTT CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -303,12 +572,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://wmts100.geo.admin.ch/1.0.0/ch.bav.haltestellen-oev/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© OFT",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 18,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -317,23 +586,23 @@
 				}
 			],
 			"unique_id": "Arret TP CH",
-			"folder_key":"Suisse"
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
-				"default": "Arret TP CH"
+				"default": "SwissTopo Orthophoto"
 			},
 			"description": {
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "https://wmts100.geo.admin.ch/1.0.0/ch.bav.haltestellen-oev/default/current/3857/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swissimage/default/current/3857/{z}/{x}/{y}.jpeg",
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -341,8 +610,33 @@
 					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
 				}
 			],
-			"unique_id": "Arret TP CH",
-			"folder_key":"Suisse"
+			"unique_id": "smartmap-1216",
+			"folder_key": "Suisse"
+		},
+		{
+			"name": {
+				"default": "SwissTopo Relief LiDAR (swissALTI3D)"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{z}/{x}/{y}.png",
+			"attribution": "© swisstopo",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1217",
+			"folder_key": "Suisse"
 		},
 		{
 			"name": {
@@ -352,13 +646,13 @@
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "https://ign.es/wmts/mapa-raster?layer=MTN&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&&TileMatrix={z}&TileCol={x}&TileRow={y}",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://ign.es/wmts/mapa-raster?layer=MTN&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&TileMatrix={z}&TileCol={x}&TileRow={y}",
+			"attribution": "© IGN España",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -367,7 +661,7 @@
 				}
 			],
 			"unique_id": "Scan ES",
-			"folder_key":"Espagne"
+			"folder_key": "Espagne"
 		},
 		{
 			"name": {
@@ -377,13 +671,13 @@
 				"default": ""
 			},
 			"type": "onlinemap",
-			"url": "https://www.ign.es/wmts/pnoa-ma?layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&&TileMatrix={z}&TileCol={x}&TileRow={y}",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"url": "https://www.ign.es/wmts/pnoa-ma?layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&TileMatrix={z}&TileCol={x}&TileRow={y}",
+			"attribution": "© IGN España",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 19,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -392,23 +686,73 @@
 				}
 			],
 			"unique_id": "Image ES",
-			"folder_key":"Espagne"
+			"folder_key": "Espagne"
 		},
 		{
 			"name": {
-				"default": "Scan Au"
+				"default": "IGN Espagne Relief LiDAR"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://wmts-mapa-lidar.idee.es/lidar?layer=EL.GridCoverageDSM&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/png&TileMatrix={z}&TileCol={x}&TileRow={y}",
+			"attribution": "CC BY 4.0 scne.es",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1302",
+			"folder_key": "Espagne"
+		},
+		{
+			"name": {
+				"default": "Catalogne Topo ICGC"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wmts/topografic/MON3857NW/{z}/{x}/{y}.png",
+			"attribution": "© Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1310",
+			"folder_key": "Espagne"
+		},
+		{
+			"name": {
+				"default": "Scan AU"
 			},
 			"description": {
 				"default": ""
 			},
 			"type": "onlinemap",
 			"url": "https://maps.bev.gv.at/tiles/karte/{z}/{x}/{y}.png",
-			"attribution": "Â© IGN",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
+			"attribution": "© BEV",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
 			"minZoom": 0,
-			"maxZoom": 22,
+			"maxZoom": 16,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -417,8 +761,403 @@
 				}
 			],
 			"unique_id": "Scan AU",
-			"folder_key":"Autriche"
+			"folder_key": "Autriche"
+		},
+		{
+			"name": {
+				"default": "Belgique Carte"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://cartoweb.wmts.ngi.be/1.0.0/topo/default/3857/{z}/{y}/{x}.png",
+			"attribution": "© IGN Belgique (NGI)",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 7,
+			"maxZoom": 17,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1600",
+			"folder_key": "Belgique"
+		},
+		{
+			"name": {
+				"default": "Italie Piémont BDTRE"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://geomap.reteunitaria.piemonte.it/mapproxy/service?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=regp_sfondo_bdtre_epsg3857&STYLE=default&TILEMATRIXSET=grid_global_mercator_3857&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+			"attribution": "© Regione Piemonte - BDTRE",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 10,
+			"maxZoom": 17,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1800",
+			"folder_key": "Italie"
+		},
+		{
+			"name": {
+				"default": "OpenSlopeMap Pentes Alpes"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tileserver1.openslopemap.org/OSloOVERLAY_LR_Alps_16/{z}/{x}/{y}.png",
+			"attribution": "OpenSlopeMap.org (CC-BY-SA)",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 8,
+			"maxZoom": 16,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-1810",
+			"folder_key": "Alpes"
+		},
+		{
+			"name": {
+				"default": "Google Plan"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://mt0.google.com/vt/lyrs=m&x={x}&y={y}&z={z}",
+			"attribution": "© Google",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10020",
+			"folder_key": "Google"
+		},
+		{
+			"name": {
+				"default": "Google Satellite"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://mt0.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+			"attribution": "© Google",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 20,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10021",
+			"folder_key": "Google"
+		},
+		{
+			"name": {
+				"default": "Google Hybrid"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://mt0.google.com/vt/lyrs=y&x={x}&y={y}&z={z}",
+			"attribution": "© Google",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 20,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10022",
+			"folder_key": "Google"
+		},
+		{
+			"name": {
+				"default": "Google Terrain, Street"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://mt0.google.com/vt/lyrs=p&x={x}&y={y}&z={z}",
+			"attribution": "© Google",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 15,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10025",
+			"folder_key": "Google"
+		},
+		{
+			"name": {
+				"default": "Google Bike"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://mt1.google.com/vt/lyrs=m@121,bike&x={x}&y={y}&z={z}",
+			"attribution": "© Google",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10026",
+			"folder_key": "Google"
+		},
+		{
+			"name": {
+				"default": "Bing Satellite"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap_bing",
+			"url": "https://ecn.t0.tiles.virtualearth.net/tiles/a{quadkey}.jpeg?g=604&mkt=en-us&n=z",
+			"attribution": "© Microsoft",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 1,
+			"maxZoom": 19,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "smartmap-10054",
+			"folder_key": "Monde"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails Hiking"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/hiking/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10900",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails Cycling"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/cycling/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10901",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails MTB"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/mtb/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10902",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails Inline Skating"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/skating/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10903",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails Horse Riding"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/riding/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10904",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "Waymarked Trails Winter Sport Slopes"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://tile.waymarkedtrails.org/slopes/{z}/{x}/{y}.png",
+			"attribution": "© waymarkedtrails.org, OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 18,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10905",
+			"folder_key": "Waymarked"
+		},
+		{
+			"name": {
+				"default": "OSM OpenTopoMap"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://a.tile.opentopomap.org/{z}/{x}/{y}.png",
+			"attribution": "© OpenStreetMap contributors, SRTM, OpenTopoMap (CC-BY-SA)",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 17,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10930",
+			"folder_key": "OSM"
+		},
+		{
+			"name": {
+				"default": "OSM CycleMap"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "http://a.tile.opencyclemap.org/cycle/{z}/{x}/{y}.png",
+			"attribution": "© OpenStreetMap contributors",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 17,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10931",
+			"folder_key": "OSM"
+		},
+		{
+			"name": {
+				"default": "OSM CyclOSM"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://a.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png",
+			"attribution": "CyclOSM, © OpenStreetMap contributors, OSM France",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 0,
+			"maxZoom": 20,
+			"projection": "EPSG_4326",
+			"unique_id": "smartmap-10932",
+			"folder_key": "OSM"
 		}
-		]
+	]
 }
-

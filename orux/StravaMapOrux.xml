@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- À copier dans oruxmaps/mapfiles/customonlinemaps/ -->
+<onlinemapsources>
+	<onlinemapsource uid="701401">
+		<name>Strava - All</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701402">
+		<name>Strava - Run</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/run/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701403">
+		<name>Strava - Velo</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/ride/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701404">
+		<name>Strava - Ski</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/winter/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701405">
+		<name>Strava - VTT</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_MountainBikeRide/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701406">
+		<name>Strava - Gravel</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_GravelRide/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+	<onlinemapsource uid="701407">
+		<name>Strava - Skirando</name>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_BackcountrySki/{$z}/{$x}/{$y}.png?px=256]]></url>
+		<website><![CDATA[© Strava.com]]></website>
+		<minzoom>2</minzoom>
+		<maxzoom>15</maxzoom>
+		<projection>MERCATORESFERICAx512</projection>
+		<servers></servers>
+		<httpparam name="User-Agent">Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</httpparam>
+		<cacheable>1</cacheable>
+		<downloadable>1</downloadable>
+		<maxtilesday>0</maxtilesday>
+		<maxthreads>0</maxthreads>
+		<xop></xop>
+		<yop></yop>
+		<zop></zop>
+		<qop></qop>
+		<sop></sop>
+	</onlinemapsource>
+</onlinemapsources>

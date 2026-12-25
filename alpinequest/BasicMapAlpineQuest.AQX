@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<aqx version="11">
+	<name>SmartMap</name>
+	<description>jpicheral.github.io/smartmap.io</description>
+
+	<composite-source id="SMARTMAP1112" type="topo">
+		<name>IGN France - Carte+Iti</name>
+		<layer id="SMARTMAP1100"/>
+		<layer id="SMARTMAP1111"/>
+	</composite-source>
+
+	<composite-source id="SMARTMAP1113" type="topo">
+		<name>IGN France - Carte+Iti+Pente</name>
+		<layer id="SMARTMAP1100"/>
+		<layer id="SMARTMAP1111"/>
+		<layer id="SMARTMAP1110"/>
+	</composite-source>
+
+	<composite-source id="SMARTMAP1201" type="topo">
+		<name>SwissTopo - Carte+iti ski</name>
+		<layer id="SMARTMAP1200"/>
+		<layer id="SMARTMAP1211"/>
+	</composite-source>
+
+	<composite-source id="SMARTMAP1202" type="topo">
+		<name>SwissTopo - Carte+Pente</name>
+		<layer id="SMARTMAP1200"/>
+		<layer id="SMARTMAP1210"/>
+	</composite-source>
+
+	<composite-source id="SMARTMAP1203" type="topo">
+		<name>SwissTopo - Carte+Pente+iti ski</name>
+		<layer id="SMARTMAP1200"/>
+		<layer id="SMARTMAP1211"/>
+		<layer id="SMARTMAP1210"/>
+	</composite-source>
+
+	<source id="SMARTMAP1100" type="topo">
+		<name>IGN France - Carte</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/private/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&apikey=ign_scan_ws&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS&STYLE=normal&FORMAT=image/jpeg&TILEMATRIXSET=PM&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1102" type="satellite">
+		<name>IGN France - Orthophoto</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-19">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/jpeg&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1104" type="roads">
+		<name>IGN France - Plan</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-19">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1110" type="topo" layer="true" opacity="50" blending="multiply">
+		<name>IGN France - Pentes</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-16">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?Layer=GEOGRAPHICALGRIDSYSTEMS.SLOPES.MOUNTAIN&Style=normal&TileMatrixSet=PM&SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1111" type="topo" layer="true">
+		<name>IGN France - Itinéraire ski</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="6-16">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&TileMatrixSet=PM&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}&Layer=TRACES.RANDO.HIVERNALE&FORMAT=image/png&Style=normal]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1103" type="topo" layer="true">
+		<name>IGN France - Cadastre</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-19">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=CADASTRALPARCELS.PARCELLAIRE_EXPRESS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1105" type="roads">
+		<name>IGN France - Plan J+1</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1106" type="nautical">
+		<name>IGN France - Littoral</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="6-16">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.COASTALMAPS&TILEMATRIXSET=PM&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1120" type="hillshade">
+		<name>IGN LiDAR - Relief terrain (MNT)</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1121" type="hillshade">
+		<name>IGN LiDAR - Relief sursol (MNS)</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1122" type="topo">
+		<name>IGN LiDAR - Hauteur végétation et bâti (MNH)</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&TILEMATRIXSET=PM_0_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1123" type="topo">
+		<name>IGN LiDAR - Plan IGN LiDAR Terrain</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="6-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=PLANIGN.LIDAR.TERRAIN&TILEMATRIXSET=PM_6_18&STYLE=normal&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1124" type="topo">
+		<name>IGN LiDAR - Classification</name>
+		<copyright>© IGN</copyright>
+		<zoom-levels z="0-18">
+			<referer><![CDATA[https://data.geopf.fr/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_CLASS&TILEMATRIXSET=PM_0_18&STYLE=cartes-classes-p&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1200" type="topo">
+		<name>SwissTopo - Carte</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/{$z}/{$x}/{$y}.jpeg]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1210" type="topo" layer="true" opacity="50" blending="multiply">
+		<name>SwissTopo - Pentes</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-17">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.hangneigung-ueber_30/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1211" type="topo" layer="true">
+		<name>SwissTopo - Itinéraire ski</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-17">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts101.geo.admin.ch/1.0.0/ch.swisstopo-karto.skitouren/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1213" type="topo" layer="true">
+		<name>SwissTopo - Itinéraire pédestre</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-18">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swisstlm3d-wanderwege/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1214" type="topo" layer="true">
+		<name>SwissTopo - Itinéraire VTT</name>
+		<copyright>© OFROU / SuisseMobile</copyright>
+		<zoom-levels z="0-18">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.astra.mountainbikeland/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1215" type="topo" layer="true">
+		<name>SwissTopo - Arret transport en commun</name>
+		<copyright>© OFT</copyright>
+		<zoom-levels z="0-18">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts100.geo.admin.ch/1.0.0/ch.bav.haltestellen-oev/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1216" type="satellite">
+		<name>SwissTopo - Orthophoto</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swissimage/default/current/3857/{$z}/{$x}/{$y}.jpeg]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1217" type="hillshade">
+		<name>SwissTopo - Relief LiDAR (swissALTI3D)</name>
+		<copyright>© swisstopo</copyright>
+		<zoom-levels z="0-18">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1300" type="topo">
+		<name>IGN Espagne - Carte</name>
+		<copyright>© IGN España</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://ign.es/wmts/mapa-raster?layer=MTN&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&TileMatrix={$z}&TileCol={$x}&TileRow={$y}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1301" type="satellite">
+		<name>IGN Espagne - Orthophoto</name>
+		<copyright>© IGN España</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://www.ign.es/wmts/pnoa-ma?layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&TileMatrix={$z}&TileCol={$x}&TileRow={$y}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1302" type="hillshade">
+		<name>IGN Espagne - Relief LiDAR</name>
+		<copyright>CC BY 4.0 scne.es</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://wmts-mapa-lidar.idee.es/lidar?layer=EL.GridCoverageDSM&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/png&TileMatrix={$z}&TileCol={$x}&TileRow={$y}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1310" type="topo">
+		<name>Catalogne - Topo ICGC</name>
+		<copyright>© Institut Cartogràfic i Geològic de Catalunya (ICGC)</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wmts/topografic/MON3857NW/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1400" type="topo">
+		<name>Autriche - Carte</name>
+		<copyright>© BEV</copyright>
+		<zoom-levels z="0-16">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://maps.bev.gv.at/tiles/karte/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1600" type="topo">
+		<name>Belgique - Carte</name>
+		<copyright>© IGN Belgique (NGI)</copyright>
+		<zoom-levels z="7-17">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://cartoweb.wmts.ngi.be/1.0.0/topo/default/3857/{$z}/{$y}/{$x}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1800" type="topo">
+		<name>Italie - Piémont BDTRE</name>
+		<copyright>© Regione Piemonte - BDTRE</copyright>
+		<zoom-levels z="10-17">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://geomap.reteunitaria.piemonte.it/mapproxy/service?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=regp_sfondo_bdtre_epsg3857&STYLE=default&TILEMATRIXSET=grid_global_mercator_3857&FORMAT=image/png&TILEMATRIX={$z}&TILEROW={$y}&TILECOL={$x}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1810" type="topo" layer="true" opacity="50" blending="multiply">
+		<name>OpenSlopeMap - Pentes Alpes</name>
+		<copyright>OpenSlopeMap.org (CC-BY-SA)</copyright>
+		<zoom-levels z="8-16">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://tileserver1.openslopemap.org/OSloOVERLAY_LR_Alps_16/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10020" type="roads">
+		<name>Google - Plan</name>
+		<copyright>© Google</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://mt0.google.com/vt/lyrs=m&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=m&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt2.google.com/vt/lyrs=m&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt3.google.com/vt/lyrs=m&x={$x}&y={$y}&z={$z}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10021" type="satellite">
+		<name>Google - Satellite</name>
+		<copyright>© Google</copyright>
+		<zoom-levels z="0-20">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://mt0.google.com/vt/lyrs=s&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=s&x={$x}&y={$y}&z={$z}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10022" type="hybrid">
+		<name>Google - Hybrid</name>
+		<copyright>© Google</copyright>
+		<zoom-levels z="0-20">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://mt0.google.com/vt/lyrs=y&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=y&x={$x}&y={$y}&z={$z}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10025" type="roads">
+		<name>Google - Terrain, Street</name>
+		<copyright>© Google</copyright>
+		<zoom-levels z="0-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://mt0.google.com/vt/lyrs=p&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=p&x={$x}&y={$y}&z={$z}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10026" type="topo">
+		<name>Google - Bike</name>
+		<copyright>© Google</copyright>
+		<zoom-levels z="0-19">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=m@121,bike&x={$x}&y={$y}&z={$z}]]></server>
+			<server><![CDATA[https://mt1.google.com/vt/lyrs=m@121,bike&x={$x}&y={$y}&z={$z}]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10054" type="satellite">
+		<name>Bing - Satellite</name>
+		<copyright>© Microsoft</copyright>
+		<zoom-levels z="1-19">
+			<referer><![CDATA[https://www.bing.com/maps/]]></referer>
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://ecn.t0.tiles.virtualearth.net/tiles/a{$q}.jpeg?g=604&mkt=en-us&n=z]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10900" type="topo" layer="true">
+		<name>Waymarked Trails - Hiking</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/hiking/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10901" type="topo" layer="true">
+		<name>Waymarked Trails - Cycling</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/cycling/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10902" type="topo" layer="true">
+		<name>Waymarked Trails - MTB</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/mtb/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10903" type="topo" layer="true">
+		<name>Waymarked Trails - Inline Skating</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/skating/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10904" type="topo" layer="true">
+		<name>Waymarked Trails - Horse Riding</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/riding/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10905" type="topo" layer="true">
+		<name>Waymarked Trails - Winter Sport Slopes</name>
+		<copyright>© waymarkedtrails.org, OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-18">
+			<server><![CDATA[https://tile.waymarkedtrails.org/slopes/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10930" type="topo">
+		<name>OSM - OpenTopoMap</name>
+		<copyright>© OpenStreetMap contributors, SRTM, OpenTopoMap (CC-BY-SA)</copyright>
+		<zoom-levels z="0-17">
+			<server><![CDATA[https://a.tile.opentopomap.org/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[https://b.tile.opentopomap.org/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[https://c.tile.opentopomap.org/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10931" type="topo">
+		<name>OSM - CycleMap</name>
+		<copyright>© OpenStreetMap contributors</copyright>
+		<zoom-levels z="0-17">
+			<server><![CDATA[http://a.tile.opencyclemap.org/cycle/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[http://b.tile.opencyclemap.org/cycle/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[http://c.tile.opencyclemap.org/cycle/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP10932" type="topo">
+		<name>OSM - CyclOSM</name>
+		<copyright>CyclOSM, © OpenStreetMap contributors, OSM France</copyright>
+		<zoom-levels z="0-20">
+			<server><![CDATA[https://a.tile-cyclosm.openstreetmap.fr/cyclosm/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[https://b.tile-cyclosm.openstreetmap.fr/cyclosm/{$z}/{$x}/{$y}.png]]></server>
+			<server><![CDATA[https://c.tile-cyclosm.openstreetmap.fr/cyclosm/{$z}/{$x}/{$y}.png]]></server>
+		</zoom-levels>
+	</source>
+
+</aqx>
