@@ -35,6 +35,10 @@
     <dest><![CDATA[/mapsOnline/custom/Italie.png]]></dest>
   </download>
   <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/openslopemap.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/OpenSlopeMap.png]]></dest>
+  </download>
+  <download>
     <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/google.png]]></source>
     <dest><![CDATA[/mapsOnline/custom/Google.png]]></dest>
   </download>

@@ -8,6 +8,7 @@ Cartes les plus courantes :
 - Espagne - IGN : topo, orthophoto
 - Autriche, Belgique : topo
 - Italie - Piémont : carte BDTRE
+- Alpes - OpenSlopeMap : surcouche pentes
 - Monde - Google : plan, satellite, hybride, terrain, vélo
 - Monde - Bing : satellite
 - Monde - Waymarked Trails : surcouches itinéraires pédestre, vélo, VTT, cheval, ski piste, roller
@@ -386,6 +387,20 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<countries>Italie</countries>
 		<attribution><![CDATA[(c) Regione Piemonte - BDTRE]]></attribution>
 		<usage>hiking, cycle</usage>
+	</provider>
+
+	<!-- OpenSlopeMap (Alpes), CC-BY-SA : https://www.openslopemap.org/projekt/lizenzen/ -->
+	<provider id="1810" type="0" visible="true" background="-1">
+		<name>OpenSlopeMap</name>
+		<mode>Pentes Alpes</mode>
+		<url><![CDATA[https://tileserver1.openslopemap.org/OSloOVERLAY_LR_Alps_16/{z}/{x}/{y}.png]]></url>
+		<zoomPart>{z}-8</zoomPart>
+		<zoomMin>8</zoomMin>
+		<zoomMax>24</zoomMax>
+		<tileSize>256</tileSize>
+		<countries>Italie, France, Suisse, Autriche</countries>
+		<attribution><![CDATA[OpenSlopeMap.org (CC-BY-SA)]]></attribution>
+		<usage>overlay, ski</usage>
 	</provider>
 
 
