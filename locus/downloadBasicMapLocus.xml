@@ -1,10 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Cartes, puis un logo par groupe : le nom du PNG installé doit être identique au <name> des cartes -->
 <locusActions>
   <download>
-	<source>    
-		<![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/BasicLocusMap.xml]]>
-    </source>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/BasicLocusMap.xml]]></source>
     <dest><![CDATA[/mapsOnline/custom/BasicLocusMap.xml]]></dest>
-	<after>refreshMap</after>
+    <after>refreshMap</after>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/ign-france.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/IGN France.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/ign-lidar.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/IGN LiDAR.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/swisstopo.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/SwissTopo.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/ign-espagne.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/IGN Espagne.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/catalogne.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Catalogne.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/autriche.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Autriche.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/belgique.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Belgique.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/italie.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Italie.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/openslopemap.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/OpenSlopeMap.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/google.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Google.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/bing.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Bing.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/waymarked-trails.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Waymarked Trails.png]]></dest>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/osm.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/OSM.png]]></dest>
+    <after>refreshMap</after>
   </download>
 </locusActions>

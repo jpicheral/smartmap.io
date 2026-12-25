@@ -3,6 +3,9 @@
 
 <!-- Doc de réf pour la syntaxe de ce fichier :
 https://docs.locusmap.eu/doku.php?id=manual:advanced:customization:online_maps
+
+Les tuiles Strava font 512 px : le zoom Locus vaut donc zoom des tuiles + 9
+(et non + 8 comme pour les tuiles de 256 px). Strava ne fournit rien au-delà du zoom 15.
 -->
 
 <providers>  
@@ -12,86 +15,92 @@ https://docs.locusmap.eu/doku.php?id=manual:advanced:customization:online_maps
 	<provider id="1401" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>All</mode>
-		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{z}/{x}/{y}.png]]></url>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{z}/{x}/{y}.png?px=256]]></url>
 		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 	
 	<provider id="1402" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>Run</mode>
 		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/run/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 
 	<provider id="1403" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>Velo</mode>
 		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/ride/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 
 	<provider id="1404" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>Ski</mode>
 		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/winter/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 	
 	<provider id="1405" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>VTT</mode>
 		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_MountainBikeRide/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 
 	<provider id="1406" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>Gravel</mode>
-		<url><![CDATA[https://proxy.nakarte.me/https/heatmap-external-b.strava.com/tiles-auth/sport_GravelRide/hot/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_GravelRide/{z}/{x}/{y}.png?px=256]]></url>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>
 
 	<provider id="1407" type="0" visible="true" background="-1">
 		<name>Strava</name>
 		<mode>Skirando</mode>
-		<url><![CDATA[https://proxy.nakarte.me/https/heatmap-external-b.strava.com/tiles-auth/sport_BackcountrySki/hot/{z}/{x}/{y}.png?px=256]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
+		<url><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_BackcountrySki/{z}/{x}/{y}.png?px=256]]></url>
+		<extraHeader><![CDATA[User-Agent#Mozilla/5.0 (Windows NT 6.1; WOW64; rv:7.0.1) Gecko/20100101 Firefox/7.0.1]]></extraHeader>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>11</zoomMin>
+		<zoomMax>24</zoomMax>
 		<tileSize>512</tileSize>
 		<countries>World</countries>
-		<usage>Superposition</usage>
+		<usage>overlay</usage>
 	</provider>	
 	
 </providers>
