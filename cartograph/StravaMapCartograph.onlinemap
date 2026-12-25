@@ -1,6 +1,6 @@
 {
 	"version": 3,
-	"folders":[
+	"folders": [
 		{
 			"name": {
 				"default": "Strava"
@@ -8,36 +8,11 @@
 			"description": {
 				"default": ""
 			},
-			"folder_key":"",
-			"key":"strava"
+			"folder_key": "",
+			"key": "strava"
 		}
 	],
 	"maps": [
-		{
-			"name": {
-				"default": "Strava Ride"
-			},
-			"description": {
-				"default": ""
-			},
-			"type": "onlinemap",
-			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/ride/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
-			"projection": "EPSG_4326",
-			"headers": [
-				{
-					"key": "User-Agent",
-					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
-				}
-			],
-			"unique_id": "Strava Ride",
-			"folder_key":"strava"
-		},
 		{
 			"name": {
 				"default": "Strava All"
@@ -47,12 +22,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -61,7 +36,7 @@
 				}
 			],
 			"unique_id": "Strava All",
-			"folder_key":"strava"
+			"folder_key": "strava"
 		},
 		{
 			"name": {
@@ -72,12 +47,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/run/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -86,7 +61,32 @@
 				}
 			],
 			"unique_id": "Strava Run",
-			"folder_key":"strava"
+			"folder_key": "strava"
+		},
+		{
+			"name": {
+				"default": "Strava Ride"
+			},
+			"description": {
+				"default": ""
+			},
+			"type": "onlinemap",
+			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/ride/{z}/{x}/{y}.png?px=256",
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
+			"projection": "EPSG_4326",
+			"headers": [
+				{
+					"key": "User-Agent",
+					"value": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"
+				}
+			],
+			"unique_id": "Strava Ride",
+			"folder_key": "strava"
 		},
 		{
 			"name": {
@@ -97,12 +97,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/winter/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -111,7 +111,7 @@
 				}
 			],
 			"unique_id": "Strava Ski",
-			"folder_key":"strava"
+			"folder_key": "strava"
 		},
 		{
 			"name": {
@@ -122,12 +122,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_MountainBikeRide/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -136,7 +136,7 @@
 				}
 			],
 			"unique_id": "Strava VTT",
-			"folder_key":"strava"
+			"folder_key": "strava"
 		},
 		{
 			"name": {
@@ -147,12 +147,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_GravelRide/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -161,7 +161,7 @@
 				}
 			],
 			"unique_id": "Strava Gravel",
-			"folder_key":"strava"
+			"folder_key": "strava"
 		},
 		{
 			"name": {
@@ -172,12 +172,12 @@
 			},
 			"type": "onlinemap",
 			"url": "https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_BackcountrySki/{z}/{x}/{y}.png?px=256",
-			"attribution": "Â© Strava.com",
-			"defaultLatitude": 51.47,
-			"defaultLongitude": 0,
-			"defaultZoom": 1,
-			"minZoom": 0,
-			"maxZoom": 22,
+			"attribution": "© Strava.com",
+			"defaultLatitude": 45.2,
+			"defaultLongitude": 5.7,
+			"defaultZoom": 8,
+			"minZoom": 2,
+			"maxZoom": 15,
 			"projection": "EPSG_4326",
 			"headers": [
 				{
@@ -186,8 +186,7 @@
 				}
 			],
 			"unique_id": "Strava Skirando",
-			"folder_key":"strava"
+			"folder_key": "strava"
 		}
 	]
 }
-

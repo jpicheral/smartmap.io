@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<aqx version="11">
+	<name>SmartMap Strava</name>
+	<description>jpicheral.github.io/smartmap.io</description>
+
+	<source id="SMARTMAP1401" type="topo" layer="true">
+		<name>Strava - All</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/all/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1402" type="topo" layer="true">
+		<name>Strava - Run</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/run/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1403" type="topo" layer="true">
+		<name>Strava - Velo</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/ride/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1404" type="topo" layer="true">
+		<name>Strava - Ski</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/winter/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1405" type="topo" layer="true">
+		<name>Strava - VTT</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_MountainBikeRide/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1406" type="topo" layer="true">
+		<name>Strava - Gravel</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_GravelRide/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+	<source id="SMARTMAP1407" type="topo" layer="true">
+		<name>Strava - Skirando</name>
+		<copyright>© Strava.com</copyright>
+		<zoom-levels z="2-15">
+			<user-agent>Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0</user-agent>
+			<server><![CDATA[https://strava-heatmap-proxy.jpicheral.workers.dev/global/hot/sport_BackcountrySki/{$z}/{$x}/{$y}.png?px=256]]></server>
+		</zoom-levels>
+	</source>
+
+</aqx>
