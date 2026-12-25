@@ -5,12 +5,12 @@ Cartes les plus courantes :
 - France - IGN : scan topo, plan, plan J+1, orthophoto, cadastre, littoral, pente, iti ski
 - France - IGN LiDAR HD : relief terrain (MNT), relief sursol (MNS), hauteur végétation et bâti (MNH), plan LiDAR, classification
 - Suisse - Swisstopo : topo, orthophoto, pente, iti ski, iti pédestre, iti VTT, arrêts TP
-- Espagne - IGN : topo, plan, orthophoto
+- Espagne - IGN : topo, orthophoto
 - Autriche, Belgique, Luxembourg : topo
 - Monde - Google : plan, satellite, hybride, terrain, vélo
 - Monde - Bing : satellite
 - Monde - Waymarked Trails : surcouches itinéraires pédestre, vélo, VTT, cheval, ski piste, roller
-- Monde - OSM : OpenTopoMap, CycleMap, OpenSeaMap (surcouche)
+- Monde - OSM : OpenTopoMap, CycleMap
 
 Zooms Locus = zoom des tuiles + 8
 
@@ -345,18 +345,6 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<usage>photo</usage>
 	</provider>
 
-	<provider id="1302" type="0" visible="true" background="-1">
-		<name>IGN Espagne</name>
-		<mode>Plan</mode>
-		<url><![CDATA[https://www.ign.es/wmts/ign-base?layer=IGNBaseTodo&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/jpeg&TileMatrix={z}&TileCol={x}&TileRow={y}]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>27</zoomMax>
-		<tileSize>256</tileSize>
-		<countries>Espagne</countries>
-		<usage>city, road</usage>
-	</provider>
-
 
 	<!-- (Autriche) -->
 	<provider id="1400" type="0" visible="true" background="-1">
@@ -589,18 +577,6 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<tileSize>256</tileSize>
 		<countries>World</countries>
 		<usage>cycle</usage>
-	</provider>
-
-	<provider id="10932" type="0" visible="true" background="-1">
-		<name>OSM</name>
-		<mode>OpenSeaMap</mode>
-		<url><![CDATA[https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>8</zoomMin>
-		<zoomMax>26</zoomMax>
-		<tileSize>256</tileSize>
-		<countries>World</countries>
-		<usage>overlay</usage>
 	</provider>
 
 </providers>
