@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Cartes, puis un logo par groupe : le nom du PNG installé doit être identique au <name> des cartes -->
 <locusActions>
   <download>
-	<source>    
-		<![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/StravaLocusMap.xml]]>
-    </source>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/StravaLocusMap.xml]]></source>
     <dest><![CDATA[/mapsOnline/custom/StravaLocusMap.xml]]></dest>
-	<after>refreshMap</after>
+    <after>refreshMap</after>
+  </download>
+  <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/strava.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Strava.png]]></dest>
+    <after>refreshMap</after>
   </download>
 </locusActions>
