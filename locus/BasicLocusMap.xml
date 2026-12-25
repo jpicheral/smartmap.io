@@ -6,7 +6,7 @@ Cartes les plus courantes :
 - France - IGN LiDAR HD : relief terrain (MNT), relief sursol (MNS), hauteur végétation et bâti (MNH), plan LiDAR, classification
 - Suisse - Swisstopo : topo, orthophoto, pente, iti ski, iti pédestre, iti VTT, arrêts TP
 - Espagne - IGN : topo, orthophoto
-- Autriche, Belgique, Luxembourg : topo
+- Autriche, Belgique : topo
 - Monde - Google : plan, satellite, hybride, terrain, vélo
 - Monde - Bing : satellite
 - Monde - Waymarked Trails : surcouches itinéraires pédestre, vélo, VTT, cheval, ski piste, roller
@@ -370,19 +370,6 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<zoomMax>25</zoomMax>
 		<tileSize>256</tileSize>
 		<countries>Belgique</countries>
-		<usage>hiking, cycle</usage>
-	</provider>
-
-	<!-- Geoportail (Luxembourg) -->
-	<provider id="1700" type="0" visible="true" background="-1">
-		<name>Luxembourg</name>
-		<mode>Carte</mode>
-		<url><![CDATA[https://wmts1.geoportail.lu/opendata/wmts/topo/GLOBAL_WEBMERCATOR_4_V3/{z}/{x}/{y}.png]]></url>
-		<zoomPart>{z}-8</zoomPart>
-		<zoomMin>18</zoomMin>
-		<zoomMax>25</zoomMax>
-		<tileSize>256</tileSize>
-		<countries>Luxembourg</countries>
 		<usage>hiking, cycle</usage>
 	</provider>
 
