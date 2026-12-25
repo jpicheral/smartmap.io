@@ -136,7 +136,7 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<zoomMax>24</zoomMax>
 		<tileSize>256</tileSize>
 		<countries>France</countries>
-		<usage>water</usage>
+		<usage>nautical</usage>
 	</provider>
 
 	<!-- LIDAR HD IGN (France) -->
