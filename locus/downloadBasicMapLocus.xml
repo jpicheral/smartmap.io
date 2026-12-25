@@ -23,6 +23,10 @@
     <dest><![CDATA[/mapsOnline/custom/IGN Espagne.png]]></dest>
   </download>
   <download>
+    <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/catalogne.png]]></source>
+    <dest><![CDATA[/mapsOnline/custom/Catalogne.png]]></dest>
+  </download>
+  <download>
     <source><![CDATA[https://raw.githubusercontent.com/jpicheral/smartmap.io/refs/heads/main/locus/logos/autriche.png]]></source>
     <dest><![CDATA[/mapsOnline/custom/Autriche.png]]></dest>
   </download>

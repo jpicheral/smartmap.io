@@ -323,6 +323,19 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<usage>photo</usage>
 	</provider>
 
+	<provider id="1217" type="0" visible="true" background="-1">
+		<name>SwissTopo</name>
+		<mode>Relief LiDAR (swissALTI3D)</mode>
+		<url><![CDATA[https://wmts10.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{z}/{x}/{y}.png]]></url>
+		<zoomPart>{z}-8</zoomPart>
+		<zoomMin>8</zoomMin>
+		<zoomMax>26</zoomMax>
+		<tileSize>256</tileSize>
+		<countries>Suisse</countries>
+		<attribution><![CDATA[(c) swisstopo]]></attribution>
+		<usage>hiking</usage>
+	</provider>
+
 	<!-- IGN (Espagne) -->
 	<provider id="1300" type="0" visible="true" background="-1">
 		<name>IGN Espagne</name>
@@ -347,6 +360,34 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<usage>photo</usage>
 	</provider>
 
+
+	<provider id="1302" type="0" visible="true" background="-1">
+		<name>IGN Espagne</name>
+		<mode>Relief LiDAR</mode>
+		<url><![CDATA[https://wmts-mapa-lidar.idee.es/lidar?layer=EL.GridCoverageDSM&style=default&tilematrixset=GoogleMapsCompatible&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image/png&TileMatrix={z}&TileCol={x}&TileRow={y}]]></url>
+		<zoomPart>{z}-8</zoomPart>
+		<zoomMin>8</zoomMin>
+		<zoomMax>27</zoomMax>
+		<tileSize>256</tileSize>
+		<countries>Espagne</countries>
+		<attribution><![CDATA[CC BY 4.0 scne.es]]></attribution>
+		<usage>hiking</usage>
+	</provider>
+
+	<!-- ICGC (Catalogne) -->
+	<provider id="1310" type="0" visible="true" background="-1">
+		<!-- tuiles de 512 px, donc {z}-9 -->
+		<name>Catalogne</name>
+		<mode>Topo ICGC</mode>
+		<url><![CDATA[https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wmts/topografic/MON3857NW/{z}/{x}/{y}.png]]></url>
+		<zoomPart>{z}-9</zoomPart>
+		<zoomMin>9</zoomMin>
+		<zoomMax>28</zoomMax>
+		<tileSize>512</tileSize>
+		<countries>Espagne</countries>
+		<attribution><![CDATA[(c) Institut Cartogràfic i Geològic de Catalunya (ICGC)]]></attribution>
+		<usage>hiking, cycle</usage>
+	</provider>
 
 	<!-- (Autriche) -->
 	<provider id="1400" type="0" visible="true" background="-1">
@@ -594,6 +635,21 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<tileSize>256</tileSize>
 		<countries>World</countries>
 		<usage>cycle</usage>
+	</provider>
+
+	<!-- CyclOSM, serveur OpenStreetMap France, trafic modéré : https://www.openstreetmap.fr/usage/ -->
+	<provider id="10932" type="0" visible="true" background="-1">
+		<name>OSM</name>
+		<mode>CyclOSM</mode>
+		<url><![CDATA[https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png]]></url>
+		<serverPart>a;b;c</serverPart>
+		<zoomPart>{z}-8</zoomPart>
+		<zoomMin>8</zoomMin>
+		<zoomMax>28</zoomMax>
+		<tileSize>256</tileSize>
+		<countries>World</countries>
+		<attribution><![CDATA[CyclOSM, (c) OpenStreetMap contributors, OSM France]]></attribution>
+		<usage>cycle, hiking</usage>
 	</provider>
 
 </providers>
