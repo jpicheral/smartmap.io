@@ -7,6 +7,7 @@ Cartes les plus courantes :
 - Suisse - Swisstopo : topo, orthophoto, pente, iti ski, iti pédestre, iti VTT, arrêts TP
 - Espagne - IGN : topo, orthophoto
 - Autriche, Belgique : topo
+- Italie - Piémont : carte BDTRE
 - Monde - Google : plan, satellite, hybride, terrain, vélo
 - Monde - Bing : satellite
 - Monde - Waymarked Trails : surcouches itinéraires pédestre, vélo, VTT, cheval, ski piste, roller
@@ -370,6 +371,20 @@ Doc de réf pour la syntaxe de ce fichier : https://docs.locusmap.eu/doku.php?id
 		<zoomMax>25</zoomMax>
 		<tileSize>256</tileSize>
 		<countries>Belgique</countries>
+		<usage>hiking, cycle</usage>
+	</provider>
+
+	<!-- Region Piemont (Italie) -->
+	<provider id="1800" type="0" visible="true" background="-1">
+		<name>Italie</name>
+		<mode>Piémont BDTRE</mode>
+		<url><![CDATA[https://geomap.reteunitaria.piemonte.it/mapproxy/service?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=regp_sfondo_bdtre_epsg3857&STYLE=default&TILEMATRIXSET=grid_global_mercator_3857&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}]]></url>
+		<zoomPart>{z}-8</zoomPart>
+		<zoomMin>18</zoomMin>
+		<zoomMax>25</zoomMax>
+		<tileSize>256</tileSize>
+		<countries>Italie</countries>
+		<attribution><![CDATA[(c) Regione Piemonte - BDTRE]]></attribution>
 		<usage>hiking, cycle</usage>
 	</provider>
 
